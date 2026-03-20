@@ -14,7 +14,7 @@ def main_poo():
     print('\n')
 
     # Crear persona
-    jose = Persona("Jose", "Humano", 30, "Haiti", "Negro", "Ingeniero Civil")
+    jose = Persona("Jose", "Humano", 30, "Haiti", "Oscuro", "Ingeniero Civil")
     jose.show_info()
     print('\n')
 
