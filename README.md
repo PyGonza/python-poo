@@ -36,11 +36,6 @@ Proyecto: `fundamentos_poo` (desarrollado por Alejandro Gonzalo)
 - Instancia `Persona`: `jose`.
 - Llama `show_info()` en cada uno y separa con saltos de línea.
 
-## 📌 ¿Por qué `Persona` no imprime `Fur Color`?
-
-Inicialmente, `Persona.show_info()` usaba `super().show_info()`, que en la herencia de `Mamifero` imprimía `Fur Color`. 
-Después de corrección, `Persona.show_info()` llama directamente a `SerVivo.show_info(self)` y maneja `Skin Color` propio, manteniendo consistencia semántica.
-
 ## ✅ Buenas prácticas demostradas
 
 - Encapsulación de atributos y comportamiento.
@@ -48,12 +43,6 @@ Después de corrección, `Persona.show_info()` llama directamente a `SerVivo.sho
 - Reutilización de métodos con `super()` (y exclusión racional de partes heredadas cuando no son semánticas).
 - Control de estado (`alive`) para métodos con efecto externo.
 
-## 💡 Recomendaciones de mejora
-
-1. Añadir validaciones de entrada (edad no negativa, strings requeridos, clases bien tipadas).
-2. Refactorizar para usar `dataclasses` con `@dataclass` y control de validez en `__post_init__`.
-3. Agregar tests automatizados (`pytest`) para clases y métodos.
-4. Incluir `README` con diagramas simples de herencia (ASCII o Mermaid).
 
 ## 🖥️ Ejecución
 
